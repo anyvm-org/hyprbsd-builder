@@ -2,6 +2,7 @@
 
 | Release | x86_64 |
 |---------|---------|
+| 15.2 | ✅ (rsync,scp,sshfs,nfs,tar) |
 | 15.1 | ✅ (rsync,scp,sshfs,nfs,tar) |
 
 amd64 only: HyprBSD builds no other architecture, and it publishes one
