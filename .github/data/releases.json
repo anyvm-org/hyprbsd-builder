@@ -8,7 +8,7 @@
       "sync": "rsync,scp,sshfs,nfs,tar",
       "shutdown": "/sbin/shutdown -p now",
       "desktop": false,
-      "build": true
+      "build": false
     },
     {
       "tag": "15.2",
